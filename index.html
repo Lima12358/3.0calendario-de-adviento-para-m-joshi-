@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#650f19">
+  <meta name="description" content="Un pequeño calendario de Adviento lleno de magia navideña.">
+  <title>Christmas Magic · Calendario de Adviento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+  <div id="snow-layer" class="snow-layer" aria-hidden="true"></div>
+  <div id="sparkle-layer" class="sparkle-layer" aria-hidden="true"></div>
+
+  <main id="app">
+    <section id="gift-scene" class="gift-scene scene active" aria-label="Regalo de Navidad">
+      <p class="floating-phrase">It's timeeeeeee</p>
+      <p class="floating-translation">Llegó el momento.</p>
+
+      <div class="gift-stage">
+        <div class="gift-shadow"></div>
+        <div id="gift-box" class="gift-box">
+          <div class="box-base">
+            <div class="box-front"></div>
+            <div class="box-side"></div>
+            <div class="box-top-pattern"></div>
+            <div class="box-ribbon ribbon-front-v"></div>
+            <div class="box-ribbon ribbon-front-h"></div>
+            <div class="box-ribbon ribbon-side-v"></div>
+          </div>
+          <div id="gift-lid" class="gift-lid">
+            <div class="lid-top">
+              <span class="silver-ornament ornament-one">✧</span>
+              <span class="silver-ornament ornament-two">❄</span>
+              <span class="silver-ornament ornament-three">✧</span>
+            </div>
+            <div class="lid-front"></div>
+            <div class="lid-side"></div>
+            <div class="lid-ribbon lid-ribbon-v"></div>
+            <div class="lid-ribbon lid-ribbon-h"></div>
+          </div>
+          <div id="gold-bow" class="gold-bow" aria-hidden="true">
+            <span class="bow-loop loop-left"></span>
+            <span class="bow-loop loop-right"></span>
+            <span class="bow-knot"></span>
+            <span class="bow-tail tail-left"></span>
+            <span class="bow-tail tail-right"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="gift-controls">
+        <p id="gift-hint" class="gift-hint">Hay algo especial esperándote...</p>
+        <button id="open-gift" class="gold-button" type="button">Abrir regalo <span aria-hidden="true">✦</span></button>
+        <p id="gift-step" class="step-counter">4 pequeños movimientos</p>
+      </div>
+    </section>
+
+    <section id="book-scene" class="book-scene scene" aria-label="Libro de Adviento">
+      <div class="book-heading">
+        <p class="book-magic-phrase">Even the Grinch Deserves a Little Christmas Magic</p>
+        <p class="book-magic-translation">Hasta el Grinch merece un poquito de magia navideña.</p>
+        <div class="heading-line"><span class="heading-rule"></span><p>DECEMBER · A LITTLE CHRISTMAS MAGIC</p><span class="heading-rule"></span></div>
+      </div>
+
+      <div class="book-wrap">
+        <div id="book" class="book">
+          <div class="page-stack stack-left"></div>
+          <div class="page-stack stack-right"></div>
+          <div class="book-spine"></div>
+          <section class="book-page left-page">
+            <div class="page-texture"></div>
+            <div class="page-ornament ornament-top-left">✧</div>
+            <div class="tree-area">
+              <div class="tree-caption">A little light for every day</div>
+              <div id="light-tree" class="light-tree" aria-label="Árbol navideño de luces doradas">
+                <div class="tree-star"><span>★</span></div>
+                <div class="tree-spiral" id="tree-spiral"></div>
+                <div class="tree-trunk"></div>
+              </div>
+              <div class="tree-base-glow"></div>
+            </div>
+            <div class="page-bottom-caption">LET THE MAGIC BEGIN</div>
+          </section>
+
+          <section class="book-page right-page">
+            <div class="page-texture"></div>
+            <div class="page-ornament ornament-top-right">✧</div>
+            <div class="right-page-content">
+              <p class="small-greeting">A season made of little surprises</p>
+              <h1>Merry Christmas,<br><em>my love</em></h1>
+              <span class="title-flourish">✦ ❧ ✦</span>
+              <p class="page-subtitle">Open a little magic every day</p>
+            </div>
+            <div class="page-bottom-caption">WITH LOVE, THIS CHRISTMAS</div>
+          </section>
+
+          <div class="santa-flight" aria-hidden="true">
+            <svg viewBox="0 0 360 120" role="img">
+              <g class="santa-reindeer">
+                <path d="M20 60 Q34 43 55 48 L69 42 80 49 93 47 103 58 96 69 78 68 70 84 64 84 67 66 48 70 42 91 35 91 37 68 23 70Z"/>
+                <path d="M53 47 Q45 34 51 26 M57 45 Q66 31 62 21 M49 34 L42 28 M63 30 L70 24"/>
+                <path d="M118 60 Q132 43 153 48 L167 42 178 49 191 47 201 58 194 69 176 68 168 84 162 84 165 66 146 70 140 91 133 91 135 68 121 70Z"/>
+                <path d="M151 47 Q143 34 149 26 M155 45 Q164 31 160 21 M147 34 L140 28 M161 30 L168 24"/>
+              </g>
+              <path class="reins" d="M95 54 Q116 35 136 53 M196 54 Q216 36 234 52"/>
+              <g class="santa-sleigh">
+                <path d="M224 61 Q247 73 279 67 L310 55 318 63 Q300 87 268 87 L236 81 Q226 77 224 61Z"/>
+                <path d="M230 88 Q270 105 315 83 Q326 78 332 65 M240 91 Q267 112 304 98"/>
+                <path d="M247 55 Q246 34 262 29 Q278 25 285 43 L289 59Z"/>
+                <circle cx="280" cy="26" r="7"/><path d="M254 31 Q249 18 261 13 L277 19"/>
+                <path d="M292 52 L303 37 316 52Z"/>
+                <path d="M295 33 L300 20 308 33Z"/>
+              </g>
+            </svg>
+          </div>
+          <div class="elf-decor elf-left" aria-hidden="true"><svg viewBox="0 0 90 100"><path d="M22 36 9 26 24 24 32 13 39 28 54 30 43 39Z M57 36 73 25 67 41Z"/><path d="M27 40 Q45 30 60 43 L65 70 22 70Z"/><circle cx="43" cy="43" r="12"/><path d="M31 34 Q37 18 54 28 L59 37Z"/><path d="M35 46h2m12 0h2" stroke="#f4dfb4" stroke-width="2"/><path d="M37 58 20 77 M53 58 69 75 M30 70 24 91 M57 70 63 91" stroke-width="6" stroke-linecap="round"/></svg></div>
+          <div class="elf-decor elf-right" aria-hidden="true"><svg viewBox="0 0 90 100"><path d="M22 36 9 26 24 24 32 13 39 28 54 30 43 39Z M57 36 73 25 67 41Z"/><path d="M27 40 Q45 30 60 43 L65 70 22 70Z"/><circle cx="43" cy="43" r="12"/><path d="M31 34 Q37 18 54 28 L59 37Z"/><path d="M35 46h2m12 0h2" stroke="#f4dfb4" stroke-width="2"/><path d="M37 58 20 77 M53 58 69 75 M30 70 24 91 M57 70 63 91" stroke-width="6" stroke-linecap="round"/></svg></div>
+          <div id="doors-layer" class="doors-layer" aria-label="Compartimentos del calendario"></div>
+          <div class="book-glint glint-one"></div>
+          <div class="book-glint glint-two"></div>
+        </div>
+      </div>
+
+      <div class="book-footer">
+        <p id="date-message">Choose a little door and discover what is inside.</p>
+        <div class="music-controls">
+          <button id="music-toggle" class="music-button" type="button" aria-label="Reproducir o pausar música">♫ <span>Play</span></button>
+          <button id="mute-toggle" class="music-button small-control" type="button" aria-label="Silenciar música">♪</button>
+          <label class="volume-control" for="music-volume">VOL</label>
+          <input id="music-volume" type="range" min="0" max="100" value="55" aria-label="Volumen">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="gift-modal" class="gift-modal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <article class="reveal-card" role="dialog" aria-modal="true" aria-labelledby="reveal-title">
+      <button id="close-modal" class="close-modal" type="button" aria-label="Cerrar regalo">×</button>
+      <div class="card-inner">
+        <div class="card-top-star">✦</div>
+        <p id="reveal-day" class="reveal-day">DECEMBER 8</p>
+        <h2 id="reveal-title">A little surprise</h2>
+        <div class="card-divider"><span>✧</span></div>
+        <div id="reveal-content" class="reveal-content"></div>
+        <div class="card-footer-decoration">❧ ✦ ❧</div>
+      </div>
+      <div class="card-ribbon"></div>
+      <div class="card-bow"><span></span><i></i><b></b></div>
+    </article>
+  </div>
+
+  <div id="youtube-player-holder" class="youtube-player-holder" aria-hidden="true">
+    <div id="youtube-player"></div>
+  </div>
+
+  <script src="regalos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

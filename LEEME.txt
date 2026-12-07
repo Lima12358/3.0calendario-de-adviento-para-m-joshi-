@@ -1,0 +1,130 @@
+CALENDARIO DE ADVIENTO 2026
+==========================
+
+ARCHIVOS
+--------
+index.html     Estructura de las escenas, libro y elementos decorativos.
+estilos.css    Diseño, texturas, colores y animaciones.
+script.js      Interacciones, nieve, destellos, árbol, Santa, fechas y música.
+regalos.js     Contenido editable de los 24 regalos.
+
+SUBIR A UN REPOSITORIO NUEVO
+----------------------------
+1. Creá un repositorio nuevo en GitHub. Nombre sugerido:
+   calendario-adviento-2026
+2. Subí los cuatro archivos anteriores y este LEEME.txt a la raíz.
+   No crees carpetas: todos los archivos deben quedar al mismo nivel.
+3. Entrá en Settings > Pages.
+4. En Build and deployment elegí Deploy from a branch.
+5. Seleccioná la rama main y la carpeta /(root). Guardá.
+6. Esperá la publicación de GitHub Pages.
+
+La dirección tendrá esta forma:
+https://TU-USUARIO.github.io/calendario-adviento-2026/
+
+MODO DE PRUEBA Y FECHAS
+-----------------------
+En script.js buscá la opción:
+
+  TEST_MODE: true,
+
+Con true se pueden abrir los 24 días para probar.
+Antes de compartir el calendario, cambiala a:
+
+  TEST_MODE: false,
+
+El calendario corresponde al 8 al 31 de diciembre de 2026. Con el modo de
+prueba desactivado, se habilitan los días anteriores y el día actual; los
+futuros permanecen bloqueados.
+
+EDITAR EL CONTENIDO DE LOS REGALOS
+----------------------------------
+Abrí regalos.js. Cada número representa un día. Modificá el título y el
+contenido dentro de ese día sin borrar las comas ni las llaves.
+
+Texto:
+  8: {
+    title: "Un título",
+    type: "text",
+    paragraphs: ["Primer párrafo.", "Segundo párrafo."]
+  }
+
+Imagen:
+  9: {
+    title: "Una foto",
+    type: "image",
+    url: "https://enlace-publico-directo/imagen.jpg",
+    alt: "Descripción de la imagen",
+    caption: "Texto opcional"
+  }
+
+Video:
+  10: {
+    title: "Un video",
+    type: "video",
+    url: "https://enlace-publico-directo/video.mp4"
+  }
+
+Audio:
+  11: {
+    title: "Una canción",
+    type: "audio",
+    url: "https://enlace-publico-directo/audio.mp3",
+    caption: "Texto opcional"
+  }
+
+Enlace:
+  12: {
+    title: "Una sorpresa",
+    type: "link",
+    url: "https://sitio-ejemplo.com",
+    description: "Texto que acompaña el enlace",
+    linkText: "Abrir"
+  }
+
+Para imágenes, videos y audios se necesita un enlace público directo al
+archivo, no la dirección de una página de vista previa.
+
+DISEÑOS DE LOS PERGAMINOS
+-------------------------
+Los regalos de los días normales alternan cuatro variaciones del mismo
+estilo: horizontal, vertical, con más detalles dorados y una versión más
+sencilla. Los días 24 y 31 comparten un diseño especial exclusivo, con más
+ornamentos, brillo y destellos. El contenido se adapta al diseño elegido.
+
+MÚSICA
+------
+La canción integrada es "All I Want for Christmas Is You" de Mariah Carey,
+mediante el reproductor de YouTube. Comienza después de la interacción que
+abre la caja. En el libro están los controles de reproducción, silencio y
+volumen. La reproducción necesita conexión a internet y el navegador puede
+imponer restricciones de autoplay.
+
+ANIMACIONES Y ELEMENTOS
+-----------------------
+- La caja se abre después de cuatro interacciones progresivas.
+- El libro contiene 24 compartimentos irregulares.
+- El árbol tiene dos hileras de luces con ciclos diferentes. La secuencia
+  sube hasta la estrella, la estrella titila tres veces y las luces vuelven
+  a bajar; continúan también los titileos individuales.
+- Santa recorre una trayectoria ondulada en la zona superior de la página
+  derecha, con movimiento suave y una estela luminosa.
+- Dos duendes pequeños se mueven sutilmente en la zona inferior.
+- La nieve cae por toda la pantalla: copos blancos perlados, algunos
+  borgoña y pequeñas partículas redondas.
+- Los destellos aparecen en distintos puntos y con frecuencias variadas.
+
+IMPORTANTE
+----------
+- Este proyecto usa cuatro archivos principales y LEEME.txt; no necesita
+  carpetas de imágenes ni el archivo árbol-referencia.jpg.
+- El repositorio anterior no se modifica. Esta versión se sube a un
+  repositorio nuevo e independiente.
+- Las fuentes decorativas se cargan desde Google Fonts. Sin conexión se
+  usan fuentes alternativas del dispositivo.
+- La música de YouTube requiere conexión y puede mostrar la interfaz propia
+  del servicio o estar sujeta a sus restricciones.
+- El paquete está preparado para probarse en GitHub Pages. Después de
+  publicarlo, revisá especialmente el tamaño de los pergaminos y las
+  posiciones de los adornos en tu celular; pueden requerir un ajuste fino
+  según el navegador y las dimensiones de pantalla.
